@@ -1,11 +1,11 @@
 {
   "mcpServers": {
     "github-jira": {
-      "command": "YOUR_ABSOLUTE_PATH_TO_PYTHON",
+      "command": ".venv\\Scripts\\python.exe",
       "args": ["mcp_github_jira_server.py"],
-      "cwd": "YOUR_ABSOLUTE_PATH_TO_PROJECT",
+      "cwd": ".",
       "env": {
-        "GITHUB_TOKEN": "your_github_token_here",
+        "GITHUB_TOKEN": "",
         "JIRA_URL": "https://your-domain.atlassian.net",
         "JIRA_CLIENT_ID": "your_client_id_here",
         "JIRA_CLIENT_SECRET": "your_client_secret_here"
